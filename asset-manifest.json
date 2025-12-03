@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sentiment-analysis-app/static/css/main.f855e6bc.css",
+    "main.js": "/sentiment-analysis-app/static/js/main.c8c7bbb8.js",
+    "index.html": "/sentiment-analysis-app/index.html",
+    "main.f855e6bc.css.map": "/sentiment-analysis-app/static/css/main.f855e6bc.css.map",
+    "main.c8c7bbb8.js.map": "/sentiment-analysis-app/static/js/main.c8c7bbb8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.c8c7bbb8.js"
+  ]
+}
